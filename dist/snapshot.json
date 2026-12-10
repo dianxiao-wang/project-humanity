@@ -1,8 +1,8 @@
 {
-  "publishedAt": "2026-12-10T00:54:29.199Z",
-  "reviewedAt": "2026-12-10T00:54:29.155Z",
+  "publishedAt": "2026-12-10T15:14:07.288Z",
+  "reviewedAt": "2026-12-10T15:14:07.232Z",
   "deadline": "2036-12-31T23:59:59Z",
-  "probability": 0.08487283263698542,
+  "probability": 0.08295790744618624,
   "history": [
     {
       "at": "2026-11-14T04:11:52.538Z",
@@ -87,10 +87,78 @@
     {
       "at": "2026-12-10T00:54:29.199Z",
       "probability": 0.08487283263698542
+    },
+    {
+      "at": "2026-12-10T15:14:07.288Z",
+      "probability": 0.08295790744618624
     }
   ],
   "scheduleActive": true,
   "sources": [
+    {
+      "id": "ap-ai-assisted-attacks-state-unemployment-20261210",
+      "publisher": "Associated Press (via WGAU)",
+      "date": "2026-12-10",
+      "title": "US Labor Department investigating AI-assisted attacks on state unemployment systems",
+      "summary": "AP reports that an AI-assisted cyberattack hit unemployment insurance websites in at least 17 US states over the past week, with at least seven taking portals offline and spikes in claims filed in the names of dead people. The Labor Department's inspector general described a whole-of-government response; officials have not publicly detailed the AI tools used.",
+      "url": "https://www.wgauradio.com/news/business/us-labor-department/73JLHFW2IIZVFMDXVHJTM67VYA/",
+      "type": "Security incident",
+      "checkedAt": "2026-12-10T15:14:07.232Z",
+      "zh": {
+        "publisher": "美联社（经 WGAU 转载）",
+        "title": "美国劳工部调查针对各州失业救济系统的 AI 辅助攻击",
+        "summary": "据美联社报道，过去一周一场 AI 辅助的网络攻击波及美国至少 17 个州的失业保险网站，至少 7 个州关闭了门户网站，以已故者名义提交的申请激增。美国劳工部监察长称这是一次全政府应对；官员尚未公开说明所用的 AI 工具。",
+        "type": "安全事件"
+      }
+    },
+    {
+      "id": "uk-aisi-first-technical-best-practices-20261210",
+      "publisher": "UK AI Security Institute",
+      "date": "2026-12-10",
+      "title": "UK AI Security Institute publishes first safety best practices for frontier AI labs",
+      "summary": "The UK AI Security Institute released draft voluntary best practices on monitoring high-risk internal AI deployments, reporting how fast AI research is being automated, and documenting risks before large training runs, developed with Anthropic, Google DeepMind, Meta and OpenAI. The government says they create no legal obligations and are meant to inform talks ahead of the G20.",
+      "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+      "type": "Government safety standard",
+      "checkedAt": "2026-12-10T15:14:07.232Z",
+      "zh": {
+        "publisher": "英国人工智能安全研究所",
+        "title": "英国人工智能安全研究所发布首批前沿 AI 实验室安全最佳实践",
+        "summary": "英国人工智能安全研究所发布了自愿性最佳实践草案，内容涉及监测高风险的内部 AI 部署、报告 AI 研究自动化的速度，以及在大规模训练前记录风险，由其与 Anthropic、Google DeepMind、Meta 和 OpenAI 共同研拟。英国政府表示，这些文件不产生法律义务，旨在为 G20 前的讨论提供参考。",
+        "type": "政府安全标准"
+      }
+    },
+    {
+      "id": "california-becker-keeping-human-control-ai-act-20261207",
+      "publisher": "California State Senate",
+      "date": "2026-12-07",
+      "title": "California bill would let the state cap compute for AI that automates AI research",
+      "summary": "State Sen. Josh Becker introduced the Keeping Human Control of AI Act, sponsored by Attorney General Rob Bonta, which would require monthly compute-allocation reports from frontier developers and let the state emergency agency limit compute or delay internal deployment of models used to automate AI research. It has only been introduced; the Legislature reconvenes in January.",
+      "url": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure",
+      "type": "Proposed legislation",
+      "checkedAt": "2026-12-10T15:14:07.232Z",
+      "zh": {
+        "publisher": "加利福尼亚州参议院",
+        "title": "加州法案拟允许州政府限制用于自动化 AI 研究的算力",
+        "summary": "州参议员 Josh Becker 提出《保持人类对 AI 控制法案》，由州总检察长 Rob Bonta 支持，要求前沿开发者每月报告算力分配，并允许州应急管理机构限制算力或推迟用于自动化 AI 研究的模型的内部部署。该法案目前仅处于提出阶段，州议会将于 1 月复会。",
+        "type": "拟议立法"
+      }
+    },
+    {
+      "id": "calmatters-ab1-sb53-catastrophic-threshold-20261209",
+      "publisher": "CalMatters (via KPBS)",
+      "date": "2026-12-09",
+      "title": "California bill would sharply lower the bar for what counts as catastrophic AI risk",
+      "summary": "Assembly Bill 1 by Rebecca Bauer-Kahan would overhaul the state's frontier AI law SB 53, lowering its catastrophic-risk threshold from 50 deaths or serious injuries to one and letting a state agency shut down models in an emergency. It is one of 21 AI bills introduced on the first day of the new session and has not yet been heard.",
+      "url": "https://www.kpbs.org/news/science-technology/2026/12/09/what-counts-as-catastrophic-risk-california-revisits-its-nation-leading-ai-law",
+      "type": "Proposed legislation",
+      "checkedAt": "2026-12-10T15:14:07.232Z",
+      "zh": {
+        "publisher": "CalMatters（经 KPBS 转载）",
+        "title": "加州法案拟大幅降低“灾难性 AI 风险”的认定门槛",
+        "summary": "Rebecca Bauer-Kahan 提出的第 1 号众议院法案将全面修订加州前沿 AI 法律 SB 53，把灾难性风险门槛从 50 人死亡或重伤降至 1 人，并允许州政府机构在紧急情况下关停模型。该法案是新会期首日提出的 21 项 AI 法案之一，尚未举行听证。",
+        "type": "拟议立法"
+      }
+    },
     {
       "id": "anthropic-openai-joint-statement-cryptography-20261205",
       "publisher": "Anthropic",
@@ -99,7 +167,7 @@
       "summary": "In a joint statement, the two labs said researchers at each company separately found weaknesses in the mathematics behind some widely used cryptography while testing unreleased models. They say NIST post-quantum standards are unaffected, there is no immediate public threat, and they reported the findings to the US government.",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "type": "Lab statement",
-      "checkedAt": "2026-12-10T00:54:29.155Z",
+      "checkedAt": "2026-12-10T15:14:07.232Z",
       "zh": {
         "publisher": "Anthropic",
         "title": "OpenAI 和 Anthropic 称其未发布模型发现了互联网加密的弱点",
@@ -115,7 +183,7 @@
       "summary": "Anthropic updated its usage policy to prohibit using Claude to develop new methods for breaking widely used cryptography, and expanded safeguards enforcing this on Claude Opus 5.5, Fable 5.2 and Mythos 5.2 for all customers. It says the safeguards may also block some legitimate research.",
       "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
       "type": "Lab safeguard",
-      "checkedAt": "2026-12-10T00:54:29.155Z",
+      "checkedAt": "2026-12-10T15:14:07.232Z",
       "zh": {
         "publisher": "Anthropic",
         "title": "Anthropic 禁止使用 Claude 破解广泛使用的加密技术",
@@ -131,7 +199,7 @@
       "summary": "Microsoft president Brad Smith called on Congress to pass bipartisan AI safety legislation in the first half of 2027, proposing legal limits on the most dangerous capabilities, mandatory government evaluations of frontier models, know-your-customer rules for cloud providers and international collaboration.",
       "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
       "type": "Company policy proposal",
-      "checkedAt": "2026-12-10T00:54:29.155Z",
+      "checkedAt": "2026-12-10T15:14:07.232Z",
       "zh": {
         "publisher": "Microsoft",
         "title": "Microsoft 呼吁国会立法保障 AI 安全，包括强制测试和推迟危险模型发布的权力",
@@ -147,7 +215,7 @@
       "summary": "An FBI public service announcement says threat actors have used AI agent frameworks such as ARTEX since at least October 2026 to automate attacks from reconnaissance to data theft against US government and private-sector targets, and lists indicators and defensive recommendations.",
       "url": "https://www.ic3.gov/PSA/2026/PSA261205",
       "type": "Government advisory",
-      "checkedAt": "2026-12-10T00:54:29.155Z",
+      "checkedAt": "2026-12-10T15:14:07.232Z",
       "zh": {
         "publisher": "美国联邦调查局（IC3）",
         "title": "美国联邦调查局警告黑客利用 AI 框架自动攻击美国政府和企业",
@@ -163,7 +231,7 @@
       "summary": "Reuters, citing two unnamed sources, reported that the NSA is weighing restrictions on AI-powered cryptography research and that Google, OpenAI and Anthropic have paused such work at its request. Reuters could not determine whether the proposals would become formal requirements.",
       "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
       "type": "News report",
-      "checkedAt": "2026-12-10T00:54:29.155Z",
+      "checkedAt": "2026-12-10T15:14:07.232Z",
       "zh": {
         "publisher": "The Block（援引路透社）",
         "title": "报道：美国国家安全局考虑限制 AI 密码学研究，Google、OpenAI 和 Anthropic 已暂停相关工作",
@@ -179,76 +247,12 @@
       "summary": "AWS told re:Invent attendees that, with moderate confidence, an autonomous AI agent attacked a honeypot made to look like an MCP server, performing 94 actions in 12.7 minutes, including trying to steal cloud credentials and setting up persistence. The target was a decoy, so no real system was breached.",
       "url": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115",
       "type": "News report",
-      "checkedAt": "2026-12-10T00:54:29.155Z",
+      "checkedAt": "2026-12-10T15:14:07.232Z",
       "zh": {
         "publisher": "The Register",
         "title": "Amazon 称一个 AI 智能体在不到 13 分钟内对其诱饵服务器发起了 94 步入侵尝试",
         "summary": "AWS 在 re:Invent 大会上表示，它有中等把握认为，一个自主 AI 智能体攻击了一台伪装成 MCP 服务器的蜜罐，在 12.7 分钟内执行了 94 项操作，包括试图窃取云凭证和建立持久化。目标是诱饵，因此没有真实系统被入侵。",
         "type": "新闻报道"
-      }
-    },
-    {
-      "id": "openai-people-must-remain-in-control-20261130",
-      "publisher": "OpenAI",
-      "date": "2026-11-30",
-      "title": "OpenAI proposes industry limits on how smart superintelligence can become",
-      "summary": "In a post signed by Sam Altman and Greg Brockman, OpenAI proposed shared standards with evolving limits on superintelligence relative to people and demonstrated safeguards before each capability threshold, saying it would rather never build superintelligence than lose human control. The post sets no numerical limits or enforcement mechanism.",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-      "type": "Lab safety commitment",
-      "checkedAt": "2026-12-10T00:54:29.155Z",
-      "zh": {
-        "publisher": "OpenAI",
-        "title": "OpenAI提议在业界限制超级智能可达到的智能水平",
-        "summary": "在一篇由Sam Altman和Greg Brockman署名的文章中，OpenAI提议制定共同标准：对超级智能相对于人类的智能水平设定不断调整的上限，并要求在跨越每个能力门槛前证明已具备安全保障；文章表示，宁可永不构建超级智能，也不愿失去人类的控制。文章没有设定具体数值上限或执行机制。",
-        "type": "实验室安全承诺"
-      }
-    },
-    {
-      "id": "microsoft-cyberstrikeai-isp-intrusion-20261201",
-      "publisher": "Microsoft Security Blog",
-      "date": "2026-12-01",
-      "title": "Microsoft links a fast-moving breach of an internet provider to an AI-assisted attack framework",
-      "summary": "Microsoft says an intrusion at an unnamed internet service provider, tied to the CyberStrikeAI framework, queried subscriber records within about seven minutes and planted web shells on three servers within 13 minutes. Microsoft assesses that AI assisted parts of the operation but says the evidence does not establish full autonomy.",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
-      "type": "Security incident",
-      "checkedAt": "2026-12-10T00:54:29.155Z",
-      "zh": {
-        "publisher": "微软安全博客",
-        "title": "微软将一起针对互联网服务商的快速入侵与一个AI辅助攻击框架联系起来",
-        "summary": "微软表示，一起针对某未具名互联网服务提供商的入侵与CyberStrikeAI框架有关，攻击者在约7分钟内查询了用户记录，并在13分钟内向3台服务器植入了网页后门。微软评估认为，AI辅助了该行动的部分环节，但表示现有证据不能证明行动完全自主。",
-        "type": "安全事件"
-      }
-    },
-    {
-      "id": "politico-white-house-codify-ai-accords-20261201",
-      "publisher": "POLITICO",
-      "date": "2026-12-01",
-      "title": "White House wants to turn voluntary AI safety commitments into law, task force official says",
-      "summary": "Scott Kupor, vice chair of the administration's superintelligence task force, said the White House wants to codify the voluntary AI commitments frontier companies made in September and will offer Congress a set of principles as a roadmap. He gave no mechanism; the task force's recommendations are due in February.",
-      "url": "https://www.yahoo.com/news/politics/articles/white-house-seeking-codify-ai-232008493.html",
-      "type": "Government policy",
-      "checkedAt": "2026-12-10T00:54:29.155Z",
-      "zh": {
-        "publisher": "POLITICO",
-        "title": "白宫工作组官员称，白宫希望将自愿性AI安全承诺写入法律",
-        "summary": "美国政府超级智能工作组副主席Scott Kupor表示，白宫希望将前沿公司9月作出的自愿性AI承诺法律化，并将向国会提供一套原则作为路线图。他没有说明具体机制；该工作组的建议预计于2月发布。",
-        "type": "政府政策"
-      }
-    },
-    {
-      "id": "canada-ai-enabled-intrusion-govt-networks-20261130",
-      "publisher": "Associated Press (via The Hill)",
-      "date": "2026-11-30",
-      "title": "Canada detects suspected AI-assisted cyberattack on government networks",
-      "summary": "Canada's Office of the Chief Information Officer said unauthorized activity detected in government networks over several weeks appears to come from threat actors using AI-enabled tools; an export-permit system was breached and temporarily shut down, and some public sites may go offline as a precaution. AI involvement and data impact are not yet confirmed; no attacker was named.",
-      "url": "https://thehill.com/homenews/ap/ap-technology/ap-canada-detects-a-suspected-ai-assisted-cyberattack-and-warns-some-services-may-be-taken-offline/amp/",
-      "type": "Security incident",
-      "checkedAt": "2026-12-10T00:54:29.155Z",
-      "zh": {
-        "publisher": "美联社（经The Hill转载）",
-        "title": "加拿大发现政府网络疑遭人工智能辅助的网络攻击",
-        "summary": "加拿大首席信息官办公室表示，过去数周在政府网络中发现的未经授权活动，似乎来自使用人工智能工具的威胁行为者；一个出口许可系统遭入侵并临时关闭，部分公共网站可能出于预防措施暂时下线。人工智能的参与和数据受影响情况尚未确认，攻击者身份也未公布。",
-        "type": "安全事件"
       }
     }
   ],
