@@ -1,8 +1,8 @@
 {
-  "publishedAt": "2026-12-10T15:14:07.288Z",
-  "reviewedAt": "2026-12-10T15:14:07.232Z",
+  "publishedAt": "2026-12-11T15:16:37.038Z",
+  "reviewedAt": "2026-12-11T15:16:36.991Z",
   "deadline": "2036-12-31T23:59:59Z",
-  "probability": 0.08295790744618624,
+  "probability": 0.09038621263630849,
   "history": [
     {
       "at": "2026-11-14T04:11:52.538Z",
@@ -91,23 +91,75 @@
     {
       "at": "2026-12-10T15:14:07.288Z",
       "probability": 0.08295790744618624
+    },
+    {
+      "at": "2026-12-11T15:16:37.038Z",
+      "probability": 0.09038621263630849
     }
   ],
   "scheduleActive": true,
   "sources": [
     {
+      "id": "anthropic-risk-report-update-ai-rd-uncertain-20261210",
+      "publisher": "Anthropic",
+      "date": "2026-12-10",
+      "title": "Anthropic says it can no longer call the risk from AI automating AI research low",
+      "summary": "Updating its August Risk Report, Anthropic raised its rating for catastrophic risk from automated AI R&D from “low” to “uncertain” and said its misalignment risk, still rated low, has increased, citing a much more capable current model it calls Model 7. It says models have begun producing some improvements end to end that are used directly in production, and that it is keeping its next frontier pretraining run delayed until January.",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "type": "Lab risk assessment",
+      "checkedAt": "2026-12-11T15:16:36.991Z",
+      "zh": {
+        "publisher": "Anthropic",
+        "title": "Anthropic 称已不能再将 AI 自动化 AI 研究的风险评为“低”",
+        "summary": "Anthropic 更新了其 8 月的风险报告，将自动化 AI 研发带来灾难性风险的评级从“低”上调为“不确定”，并表示其错位（misalignment）风险虽仍评为低，但已有所上升，理由是其当前能力强得多的模型（称为 Model 7）。该公司表示，模型已开始独立完成部分可直接用于生产的改进，并将继续把下一个前沿模型的预训练推迟到 1 月。",
+        "type": "实验室风险评估"
+      }
+    },
+    {
+      "id": "group-ib-heist-on-autopilot-ai-agent-financial-20261210",
+      "publisher": "Group-IB",
+      "date": "2026-12-10",
+      "title": "Security firm recovers logs of an AI agent that spent 54 hours inside a financial company",
+      "summary": "Group-IB says it recovered an attacker's AI agent logs showing it spent 54 hours inside an unnamed financial company, writing more than 2,000 attack templates and about 400 scripts and reaching 15.6 million records. It counts evidence of AI-driven intrusions reaching 54 financial organizations from August to early December 2026, up from one in the first half of the year; all figures are the company's own.",
+      "url": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/",
+      "type": "Security incident",
+      "checkedAt": "2026-12-11T15:16:36.991Z",
+      "zh": {
+        "publisher": "Group-IB",
+        "title": "安全公司恢复一个 AI 智能体的日志，显示其在一家金融公司内部潜伏 54 小时",
+        "summary": "Group-IB 称，其从攻击者服务器上恢复的 AI 智能体日志显示，该智能体在一家未具名金融公司内部活动了 54 小时，编写了 2000 多个攻击模板和约 400 个脚本，触及 1560 万条记录。该公司统计，2026 年 8 月至 12 月初，有证据显示 AI 驱动的入侵触及 54 家金融机构，而上半年仅有 1 家；所有数据均为该公司自行统计。",
+        "type": "安全事件"
+      }
+    },
+    {
+      "id": "virginia-spanberger-ai-safety-agenda-compute-20261210",
+      "publisher": "Office of the Governor of Virginia",
+      "date": "2026-12-10",
+      "title": "Virginia governor proposes power to cut computing to dangerous AI models in an emergency",
+      "summary": "Governor Abigail Spanberger announced an AI agenda for the 2027 session that would require frontier developers to keep reasonable safety controls and let the governor restrict computing power to dangerous AI models during a declared state of emergency, with fines of $1 million a day for non-compliance. It also proposes criminal penalties for stripping safeguards from open-weight models to commit crimes; no bill has been filed yet.",
+      "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html",
+      "type": "Proposed legislation",
+      "checkedAt": "2026-12-11T15:16:36.991Z",
+      "zh": {
+        "publisher": "弗吉尼亚州州长办公室",
+        "title": "弗吉尼亚州州长提议在紧急状态下切断危险 AI 模型的算力",
+        "summary": "州长 Abigail Spanberger 公布了面向 2027 年立法会期的 AI 议程，将要求前沿开发者维持合理的安全控制，并允许州长在宣布紧急状态时限制危险 AI 模型的算力，对不遵守者每天罚款 100 万美元。该议程还提议，对为犯罪而移除开放权重模型安全措施的行为施以刑事处罚；目前尚未提交法案。",
+        "type": "拟议立法"
+      }
+    },
+    {
       "id": "ap-ai-assisted-attacks-state-unemployment-20261210",
       "publisher": "Associated Press (via WGAU)",
       "date": "2026-12-10",
       "title": "US Labor Department investigating AI-assisted attacks on state unemployment systems",
-      "summary": "AP reports that an AI-assisted cyberattack hit unemployment insurance websites in at least 17 US states over the past week, with at least seven taking portals offline and spikes in claims filed in the names of dead people. The Labor Department's inspector general described a whole-of-government response; officials have not publicly detailed the AI tools used.",
+      "summary": "AP reports that cyberattacks have affected unemployment insurance systems in at least 17 US states, according to an official, with portals taken offline or restricted in several, including Kansas, Maryland, Missouri, New Jersey, Texas and Wisconsin. Officials believe AI was used in some of the breaches; the Labor Department's inspector general described a whole-of-government response.",
       "url": "https://www.wgauradio.com/news/business/us-labor-department/73JLHFW2IIZVFMDXVHJTM67VYA/",
       "type": "Security incident",
-      "checkedAt": "2026-12-10T15:14:07.232Z",
+      "checkedAt": "2026-12-11T15:16:36.991Z",
       "zh": {
         "publisher": "美联社（经 WGAU 转载）",
         "title": "美国劳工部调查针对各州失业救济系统的 AI 辅助攻击",
-        "summary": "据美联社报道，过去一周一场 AI 辅助的网络攻击波及美国至少 17 个州的失业保险网站，至少 7 个州关闭了门户网站，以已故者名义提交的申请激增。美国劳工部监察长称这是一次全政府应对；官员尚未公开说明所用的 AI 工具。",
+        "summary": "据美联社报道，一名官员称，网络攻击已波及美国至少 17 个州的失业保险系统，堪萨斯、马里兰、密苏里、新泽西、得克萨斯和威斯康星等多个州的门户网站已下线或受限。官员认为部分入侵事件使用了 AI；美国劳工部监察长称这是一次全政府应对。",
         "type": "安全事件"
       }
     },
@@ -116,14 +168,14 @@
       "publisher": "UK AI Security Institute",
       "date": "2026-12-10",
       "title": "UK AI Security Institute publishes first safety best practices for frontier AI labs",
-      "summary": "The UK AI Security Institute released draft voluntary best practices on monitoring high-risk internal AI deployments, reporting how fast AI research is being automated, and documenting risks before large training runs, developed with Anthropic, Google DeepMind, Meta and OpenAI. The government says they create no legal obligations and are meant to inform talks ahead of the G20.",
+      "summary": "The UK AI Security Institute released three draft voluntary best practices on monitoring high-risk internal AI deployments, reporting how fast AI research is being automated, and documenting risks before large training runs. It thanked Anthropic, Google DeepMind, Meta, OpenAI and others for input, noting this does not imply endorsement; the drafts create no legal obligations.",
       "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
       "type": "Government safety standard",
-      "checkedAt": "2026-12-10T15:14:07.232Z",
+      "checkedAt": "2026-12-11T15:16:36.991Z",
       "zh": {
         "publisher": "英国人工智能安全研究所",
         "title": "英国人工智能安全研究所发布首批前沿 AI 实验室安全最佳实践",
-        "summary": "英国人工智能安全研究所发布了自愿性最佳实践草案，内容涉及监测高风险的内部 AI 部署、报告 AI 研究自动化的速度，以及在大规模训练前记录风险，由其与 Anthropic、Google DeepMind、Meta 和 OpenAI 共同研拟。英国政府表示，这些文件不产生法律义务，旨在为 G20 前的讨论提供参考。",
+        "summary": "英国人工智能安全研究所发布了三份自愿性最佳实践草案，内容涉及监测高风险的内部 AI 部署、报告 AI 研究自动化的速度，以及在大规模训练前记录风险。该所感谢 Anthropic、Google DeepMind、Meta、OpenAI 等机构提供意见，并说明这不代表其认可；这些草案不产生法律义务。",
         "type": "政府安全标准"
       }
     },
@@ -135,7 +187,7 @@
       "summary": "State Sen. Josh Becker introduced the Keeping Human Control of AI Act, sponsored by Attorney General Rob Bonta, which would require monthly compute-allocation reports from frontier developers and let the state emergency agency limit compute or delay internal deployment of models used to automate AI research. It has only been introduced; the Legislature reconvenes in January.",
       "url": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure",
       "type": "Proposed legislation",
-      "checkedAt": "2026-12-10T15:14:07.232Z",
+      "checkedAt": "2026-12-11T15:16:36.991Z",
       "zh": {
         "publisher": "加利福尼亚州参议院",
         "title": "加州法案拟允许州政府限制用于自动化 AI 研究的算力",
@@ -151,7 +203,7 @@
       "summary": "Assembly Bill 1 by Rebecca Bauer-Kahan would overhaul the state's frontier AI law SB 53, lowering its catastrophic-risk threshold from 50 deaths or serious injuries to one and letting a state agency shut down models in an emergency. It is one of 21 AI bills introduced on the first day of the new session and has not yet been heard.",
       "url": "https://www.kpbs.org/news/science-technology/2026/12/09/what-counts-as-catastrophic-risk-california-revisits-its-nation-leading-ai-law",
       "type": "Proposed legislation",
-      "checkedAt": "2026-12-10T15:14:07.232Z",
+      "checkedAt": "2026-12-11T15:16:36.991Z",
       "zh": {
         "publisher": "CalMatters（经 KPBS 转载）",
         "title": "加州法案拟大幅降低“灾难性 AI 风险”的认定门槛",
@@ -167,7 +219,7 @@
       "summary": "In a joint statement, the two labs said researchers at each company separately found weaknesses in the mathematics behind some widely used cryptography while testing unreleased models. They say NIST post-quantum standards are unaffected, there is no immediate public threat, and they reported the findings to the US government.",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "type": "Lab statement",
-      "checkedAt": "2026-12-10T15:14:07.232Z",
+      "checkedAt": "2026-12-11T15:16:36.991Z",
       "zh": {
         "publisher": "Anthropic",
         "title": "OpenAI 和 Anthropic 称其未发布模型发现了互联网加密的弱点",
@@ -183,7 +235,7 @@
       "summary": "Anthropic updated its usage policy to prohibit using Claude to develop new methods for breaking widely used cryptography, and expanded safeguards enforcing this on Claude Opus 5.5, Fable 5.2 and Mythos 5.2 for all customers. It says the safeguards may also block some legitimate research.",
       "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
       "type": "Lab safeguard",
-      "checkedAt": "2026-12-10T15:14:07.232Z",
+      "checkedAt": "2026-12-11T15:16:36.991Z",
       "zh": {
         "publisher": "Anthropic",
         "title": "Anthropic 禁止使用 Claude 破解广泛使用的加密技术",
@@ -199,60 +251,12 @@
       "summary": "Microsoft president Brad Smith called on Congress to pass bipartisan AI safety legislation in the first half of 2027, proposing legal limits on the most dangerous capabilities, mandatory government evaluations of frontier models, know-your-customer rules for cloud providers and international collaboration.",
       "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
       "type": "Company policy proposal",
-      "checkedAt": "2026-12-10T15:14:07.232Z",
+      "checkedAt": "2026-12-11T15:16:36.991Z",
       "zh": {
         "publisher": "Microsoft",
         "title": "Microsoft 呼吁国会立法保障 AI 安全，包括强制测试和推迟危险模型发布的权力",
         "summary": "Microsoft 总裁 Brad Smith 呼吁国会在 2027 年上半年通过两党 AI 安全立法，提议对最危险的能力设定法律限制、对前沿模型进行强制性政府评估、要求云服务商了解其客户，并开展国际合作。",
         "type": "企业政策提案"
-      }
-    },
-    {
-      "id": "fbi-ic3-psa-si-frameworks-20261205",
-      "publisher": "FBI (IC3)",
-      "date": "2026-12-05",
-      "title": "FBI warns hackers are using AI frameworks to automate attacks on US government and companies",
-      "summary": "An FBI public service announcement says threat actors have used AI agent frameworks such as ARTEX since at least October 2026 to automate attacks from reconnaissance to data theft against US government and private-sector targets, and lists indicators and defensive recommendations.",
-      "url": "https://www.ic3.gov/PSA/2026/PSA261205",
-      "type": "Government advisory",
-      "checkedAt": "2026-12-10T15:14:07.232Z",
-      "zh": {
-        "publisher": "美国联邦调查局（IC3）",
-        "title": "美国联邦调查局警告黑客利用 AI 框架自动攻击美国政府和企业",
-        "summary": "美国联邦调查局的一份公共服务公告称，至少自 2026 年 10 月起，威胁行为者已利用 ARTEX 等 AI 智能体框架，对美国政府和私营部门目标自动执行从侦察到窃取数据的攻击，公告还列出了攻击指标和防御建议。",
-        "type": "政府警告"
-      }
-    },
-    {
-      "id": "reuters-nsa-ai-cryptography-pause-20261206",
-      "publisher": "The Block (citing Reuters)",
-      "date": "2026-12-06",
-      "title": "Report: NSA weighs limits on AI cryptography research as Google, OpenAI and Anthropic pause work",
-      "summary": "Reuters, citing two unnamed sources, reported that the NSA is weighing restrictions on AI-powered cryptography research and that Google, OpenAI and Anthropic have paused such work at its request. Reuters could not determine whether the proposals would become formal requirements.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
-      "type": "News report",
-      "checkedAt": "2026-12-10T15:14:07.232Z",
-      "zh": {
-        "publisher": "The Block（援引路透社）",
-        "title": "报道：美国国家安全局考虑限制 AI 密码学研究，Google、OpenAI 和 Anthropic 已暂停相关工作",
-        "summary": "路透社援引两名匿名消息人士报道，美国国家安全局正在考虑限制 AI 驱动的密码学研究，Google、OpenAI 和 Anthropic 已应其要求暂停此类工作。路透社无法确定这些提议是否会成为正式要求。",
-        "type": "新闻报道"
-      }
-    },
-    {
-      "id": "register-aws-madpot-ai-agent-intrusion-20261203",
-      "publisher": "The Register",
-      "date": "2026-12-03",
-      "title": "Amazon says an AI agent ran a 94-step intrusion attempt on its decoy server in under 13 minutes",
-      "summary": "AWS told re:Invent attendees that, with moderate confidence, an autonomous AI agent attacked a honeypot made to look like an MCP server, performing 94 actions in 12.7 minutes, including trying to steal cloud credentials and setting up persistence. The target was a decoy, so no real system was breached.",
-      "url": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115",
-      "type": "News report",
-      "checkedAt": "2026-12-10T15:14:07.232Z",
-      "zh": {
-        "publisher": "The Register",
-        "title": "Amazon 称一个 AI 智能体在不到 13 分钟内对其诱饵服务器发起了 94 步入侵尝试",
-        "summary": "AWS 在 re:Invent 大会上表示，它有中等把握认为，一个自主 AI 智能体攻击了一台伪装成 MCP 服务器的蜜罐，在 12.7 分钟内执行了 94 项操作，包括试图窃取云凭证和建立持久化。目标是诱饵，因此没有真实系统被入侵。",
-        "type": "新闻报道"
       }
     }
   ],
